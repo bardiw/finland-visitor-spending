@@ -26,4 +26,4 @@ The script prints descriptive statistics before and after filtering, compares th
 
 ## Exercise 1.2
 
-The [written answers](SMBA26-Exercises-1.2-Answer-sheet_Bardiya%20Javadi.pdf) explain how to represent categorical features in a linear model and why treating ordinal star ratings as numeric values can be misleading.
+The [written answers](SMBA26-Exercises-1.2-Answer-sheet.pdf) explain how to represent categorical features in a linear model and why treating ordinal star ratings as numeric values can be misleading.
