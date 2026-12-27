@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+
+# Course inputs and unfilled answer sheet
+VFBorderInterviewData/
+VFBorderInterviewData.csv
+VFBorderInterviewData.zip
+VFBorderInterviewData-Variables.xlsx
+SMBA26-Exercises-1.pdf
+SMBA26-Exercises-1.2-Answer-sheet.docx
+
+# Earlier figure
+nature_experience_daily_spending.png
